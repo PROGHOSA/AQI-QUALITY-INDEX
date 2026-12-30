@@ -1,0 +1,487 @@
+{
+  "overview": {
+    "total_city_days": 7304,
+    "cities_analyzed": [
+      "Bengaluru",
+      "Delhi",
+      "Kolkata",
+      "Mumbai"
+    ],
+    "date_range": {
+      "start": "2021-01-01",
+      "end": "2025-12-31"
+    },
+    "worst_city_by_mean_aqi": "Delhi",
+    "cleanest_city_by_mean_aqi": "Bengaluru",
+    "overall_oct_jan_mean_aqi": 214.79,
+    "overall_oct_nov_festival_mean_aqi": 204.75,
+    "overall_monsoon_mean_aqi": 66.79,
+    "monsoon_aqi_drop_vs_winter_pct": 68.91
+  },
+  "high_risk_ranking": [
+    {
+      "city": "Delhi",
+      "days": 1826,
+      "start_date": "2021-01-01",
+      "end_date": "2025-12-31",
+      "aqi_mean": 229.15,
+      "aqi_median": 225.55,
+      "aqi_std": 128.48,
+      "aqi_p95": 408.45,
+      "aqi_max": 434.0,
+      "pct_good_satisfactory": 21.08,
+      "pct_poor_plus": 52.79,
+      "pct_very_poor_plus": 43.76,
+      "pct_severe": 11.34,
+      "dominant_pollutant_mode": "PM10"
+    },
+    {
+      "city": "Kolkata",
+      "days": 1826,
+      "start_date": "2021-01-01",
+      "end_date": "2025-12-31",
+      "aqi_mean": 168.06,
+      "aqi_median": 143.8,
+      "aqi_std": 100.69,
+      "aqi_p95": 314.38,
+      "aqi_max": 337.5,
+      "pct_good_satisfactory": 34.39,
+      "pct_poor_plus": 40.42,
+      "pct_very_poor_plus": 18.13,
+      "pct_severe": 0.0,
+      "dominant_pollutant_mode": "PM2.5"
+    },
+    {
+      "city": "Mumbai",
+      "days": 1826,
+      "start_date": "2021-01-01",
+      "end_date": "2025-12-31",
+      "aqi_mean": 102.98,
+      "aqi_median": 106.95,
+      "aqi_std": 43.65,
+      "aqi_p95": 173.0,
+      "aqi_max": 219.9,
+      "pct_good_satisfactory": 45.67,
+      "pct_poor_plus": 0.82,
+      "pct_very_poor_plus": 0.0,
+      "pct_severe": 0.0,
+      "dominant_pollutant_mode": "PM10"
+    },
+    {
+      "city": "Bengaluru",
+      "days": 1826,
+      "start_date": "2021-01-01",
+      "end_date": "2025-12-31",
+      "aqi_mean": 76.92,
+      "aqi_median": 79.0,
+      "aqi_std": 29.39,
+      "aqi_p95": 120.75,
+      "aqi_max": 145.9,
+      "pct_good_satisfactory": 74.32,
+      "pct_poor_plus": 0.0,
+      "pct_very_poor_plus": 0.0,
+      "pct_severe": 0.0,
+      "dominant_pollutant_mode": "PM10"
+    }
+  ],
+  "peak_months_by_city": {
+    "Bengaluru": {
+      "top_peak_months": [
+        {
+          "month": 11,
+          "month_name": "Nov",
+          "mean_aqi": 104.82,
+          "p95_aqi": 131.72,
+          "pct_poor_plus": 0.0
+        },
+        {
+          "month": 12,
+          "month_name": "Dec",
+          "mean_aqi": 99.46,
+          "p95_aqi": 130.29,
+          "pct_poor_plus": 0.0
+        },
+        {
+          "month": 1,
+          "month_name": "Jan",
+          "mean_aqi": 99.27,
+          "p95_aqi": 123.47,
+          "pct_poor_plus": 0.0
+        }
+      ],
+      "cleanest_month": {
+        "month": 8,
+        "month_name": "Aug",
+        "mean_aqi": 36.93
+      },
+      "peak_to_monsoon_ratio": 2.84
+    },
+    "Delhi": {
+      "top_peak_months": [
+        {
+          "month": 11,
+          "month_name": "Nov",
+          "mean_aqi": 398.44,
+          "p95_aqi": 425.72,
+          "pct_poor_plus": 100.0
+        },
+        {
+          "month": 1,
+          "month_name": "Jan",
+          "mean_aqi": 370.29,
+          "p95_aqi": 408.98,
+          "pct_poor_plus": 100.0
+        },
+        {
+          "month": 12,
+          "month_name": "Dec",
+          "mean_aqi": 357.89,
+          "p95_aqi": 407.01,
+          "pct_poor_plus": 100.0
+        }
+      ],
+      "cleanest_month": {
+        "month": 8,
+        "month_name": "Aug",
+        "mean_aqi": 67.45
+      },
+      "peak_to_monsoon_ratio": 5.91
+    },
+    "Kolkata": {
+      "top_peak_months": [
+        {
+          "month": 1,
+          "month_name": "Jan",
+          "mean_aqi": 295.16,
+          "p95_aqi": 322.07,
+          "pct_poor_plus": 99.35
+        },
+        {
+          "month": 11,
+          "month_name": "Nov",
+          "mean_aqi": 291.2,
+          "p95_aqi": 321.52,
+          "pct_poor_plus": 97.33
+        },
+        {
+          "month": 12,
+          "month_name": "Dec",
+          "mean_aqi": 283.08,
+          "p95_aqi": 322.9,
+          "pct_poor_plus": 94.19
+        }
+      ],
+      "cleanest_month": {
+        "month": 7,
+        "month_name": "Jul",
+        "mean_aqi": 50.92
+      },
+      "peak_to_monsoon_ratio": 5.8
+    },
+    "Mumbai": {
+      "top_peak_months": [
+        {
+          "month": 11,
+          "month_name": "Nov",
+          "mean_aqi": 150.42,
+          "p95_aqi": 190.86,
+          "pct_poor_plus": 2.0
+        },
+        {
+          "month": 12,
+          "month_name": "Dec",
+          "mean_aqi": 149.21,
+          "p95_aqi": 196.83,
+          "pct_poor_plus": 3.87
+        },
+        {
+          "month": 1,
+          "month_name": "Jan",
+          "mean_aqi": 143.01,
+          "p95_aqi": 185.9,
+          "pct_poor_plus": 2.58
+        }
+      ],
+      "cleanest_month": {
+        "month": 7,
+        "month_name": "Jul",
+        "mean_aqi": 48.89
+      },
+      "peak_to_monsoon_ratio": 3.08
+    }
+  },
+  "dominant_pollutants_by_city": {
+    "Bengaluru": {
+      "primary_dominant_pollutant": "PM10",
+      "dominant_share_pct": {
+        "PM10": 82.2,
+        "PM2.5": 8.27,
+        "O3": 7.56,
+        "CO": 1.64,
+        "NO2": 0.33
+      },
+      "mean_concentrations": {
+        "PM2.5": 35.02,
+        "PM10": 77.25,
+        "NO2": 31.65,
+        "SO2": 8.1,
+        "CO": 0.88,
+        "O3": 35.3,
+        "NH3": 16.21
+      },
+      "cpcb_24h_exceedance_pct": {
+        "PM2.5": 3.01,
+        "PM10": 26.56,
+        "NO2": 0.0,
+        "SO2": 0.0,
+        "AQI": 0.0
+      }
+    },
+    "Delhi": {
+      "primary_dominant_pollutant": "PM10",
+      "dominant_share_pct": {
+        "PM10": 52.79,
+        "PM2.5": 42.11,
+        "O3": 3.5,
+        "CO": 1.37,
+        "NO2": 0.22
+      },
+      "mean_concentrations": {
+        "PM2.5": 113.4,
+        "PM10": 242.56,
+        "NO2": 47.19,
+        "SO2": 14.5,
+        "CO": 1.49,
+        "O3": 43.0,
+        "NH3": 34.19
+      },
+      "cpcb_24h_exceedance_pct": {
+        "PM2.5": 68.4,
+        "PM10": 79.13,
+        "NO2": 1.15,
+        "SO2": 0.0,
+        "AQI": 52.79
+      }
+    },
+    "Kolkata": {
+      "primary_dominant_pollutant": "PM2.5",
+      "dominant_share_pct": {
+        "PM2.5": 54.71,
+        "PM10": 39.27,
+        "O3": 4.27,
+        "CO": 1.26,
+        "NO2": 0.49
+      },
+      "mean_concentrations": {
+        "PM2.5": 73.63,
+        "PM10": 150.47,
+        "NO2": 38.73,
+        "SO2": 13.5,
+        "CO": 1.14,
+        "O3": 37.17,
+        "NH3": 23.63
+      },
+      "cpcb_24h_exceedance_pct": {
+        "PM2.5": 54.6,
+        "PM10": 65.88,
+        "NO2": 0.0,
+        "SO2": 0.0,
+        "AQI": 40.42
+      }
+    },
+    "Mumbai": {
+      "primary_dominant_pollutant": "PM10",
+      "dominant_share_pct": {
+        "PM10": 71.19,
+        "PM2.5": 24.1,
+        "O3": 3.89,
+        "CO": 0.6,
+        "NO2": 0.22
+      },
+      "mean_concentrations": {
+        "PM2.5": 47.56,
+        "PM10": 107.26,
+        "NO2": 34.35,
+        "SO2": 12.59,
+        "CO": 0.99,
+        "O3": 34.32,
+        "NH3": 19.83
+      },
+      "cpcb_24h_exceedance_pct": {
+        "PM2.5": 34.72,
+        "PM10": 54.93,
+        "NO2": 0.0,
+        "SO2": 0.0,
+        "AQI": 0.82
+      }
+    }
+  },
+  "high_risk_periods": {
+    "top_city_month_episodes": [
+      {
+        "city": "Delhi",
+        "month_name": "Nov",
+        "mean_aqi": 398.44,
+        "p95_aqi": 425.72,
+        "pct_poor_plus": 100.0,
+        "pct_very_poor_plus": 99.33
+      },
+      {
+        "city": "Delhi",
+        "month_name": "Jan",
+        "mean_aqi": 370.29,
+        "p95_aqi": 408.98,
+        "pct_poor_plus": 100.0,
+        "pct_very_poor_plus": 100.0
+      },
+      {
+        "city": "Delhi",
+        "month_name": "Dec",
+        "mean_aqi": 357.89,
+        "p95_aqi": 407.01,
+        "pct_poor_plus": 100.0,
+        "pct_very_poor_plus": 99.35
+      },
+      {
+        "city": "Delhi",
+        "month_name": "Feb",
+        "mean_aqi": 343.81,
+        "p95_aqi": 403.5,
+        "pct_poor_plus": 100.0,
+        "pct_very_poor_plus": 94.33
+      },
+      {
+        "city": "Delhi",
+        "month_name": "Oct",
+        "mean_aqi": 308.88,
+        "p95_aqi": 405.56,
+        "pct_poor_plus": 90.97,
+        "pct_very_poor_plus": 67.74
+      },
+      {
+        "city": "Kolkata",
+        "month_name": "Jan",
+        "mean_aqi": 295.16,
+        "p95_aqi": 322.07,
+        "pct_poor_plus": 99.35,
+        "pct_very_poor_plus": 66.45
+      },
+      {
+        "city": "Kolkata",
+        "month_name": "Nov",
+        "mean_aqi": 291.2,
+        "p95_aqi": 321.52,
+        "pct_poor_plus": 97.33,
+        "pct_very_poor_plus": 62.0
+      },
+      {
+        "city": "Delhi",
+        "month_name": "Mar",
+        "mean_aqi": 285.96,
+        "p95_aqi": 336.03,
+        "pct_poor_plus": 91.61,
+        "pct_very_poor_plus": 58.71
+      },
+      {
+        "city": "Kolkata",
+        "month_name": "Dec",
+        "mean_aqi": 283.08,
+        "p95_aqi": 322.9,
+        "pct_poor_plus": 94.19,
+        "pct_very_poor_plus": 53.55
+      },
+      {
+        "city": "Kolkata",
+        "month_name": "Feb",
+        "mean_aqi": 266.74,
+        "p95_aqi": 315.2,
+        "pct_poor_plus": 95.04,
+        "pct_very_poor_plus": 29.79
+      }
+    ],
+    "seasonal_window_comparison_by_city": {
+      "Bengaluru": {
+        "oct_jan_inversion_mean_aqi": 96.47,
+        "oct_jan_poor_plus_pct": 0.0,
+        "oct_nov_festival_mean_aqi": 93.52,
+        "jun_sep_monsoon_mean_aqi": 48.56,
+        "max_consecutive_very_poor_days": 0,
+        "max_consecutive_poor_days": 0
+      },
+      "Delhi": {
+        "oct_jan_inversion_mean_aqi": 358.55,
+        "oct_jan_poor_plus_pct": 97.72,
+        "oct_nov_festival_mean_aqi": 352.92,
+        "jun_sep_monsoon_mean_aqi": 94.12,
+        "max_consecutive_very_poor_days": 115,
+        "max_consecutive_poor_days": 179
+      },
+      "Kolkata": {
+        "oct_jan_inversion_mean_aqi": 267.66,
+        "oct_jan_poor_plus_pct": 85.85,
+        "oct_nov_festival_mean_aqi": 245.86,
+        "jun_sep_monsoon_mean_aqi": 65.52,
+        "max_consecutive_very_poor_days": 21,
+        "max_consecutive_poor_days": 82
+      },
+      "Mumbai": {
+        "oct_jan_inversion_mean_aqi": 136.49,
+        "oct_jan_poor_plus_pct": 2.11,
+        "oct_nov_festival_mean_aqi": 126.7,
+        "jun_sep_monsoon_mean_aqi": 58.94,
+        "max_consecutive_very_poor_days": 0,
+        "max_consecutive_poor_days": 2
+      }
+    }
+  },
+  "policy_recommendations_context": {
+    "Bengaluru": {
+      "risk_tier": "Moderate",
+      "mean_aqi": 76.92,
+      "poor_plus_days_pct": 0.0,
+      "primary_pollutant": "PM10",
+      "priority_months": [
+        "Nov",
+        "Dec",
+        "Jan"
+      ],
+      "focus_window": "Oct-Jan (Post-Monsoon / Festival & Winter Inversion)"
+    },
+    "Delhi": {
+      "risk_tier": "Critical",
+      "mean_aqi": 229.15,
+      "poor_plus_days_pct": 52.79,
+      "primary_pollutant": "PM10",
+      "priority_months": [
+        "Nov",
+        "Jan",
+        "Dec"
+      ],
+      "focus_window": "Oct-Jan (Post-Monsoon / Festival & Winter Inversion)"
+    },
+    "Kolkata": {
+      "risk_tier": "Critical",
+      "mean_aqi": 168.06,
+      "poor_plus_days_pct": 40.42,
+      "primary_pollutant": "PM2.5",
+      "priority_months": [
+        "Jan",
+        "Nov",
+        "Dec"
+      ],
+      "focus_window": "Oct-Jan (Post-Monsoon / Festival & Winter Inversion)"
+    },
+    "Mumbai": {
+      "risk_tier": "Moderate",
+      "mean_aqi": 102.98,
+      "poor_plus_days_pct": 0.82,
+      "primary_pollutant": "PM10",
+      "priority_months": [
+        "Nov",
+        "Dec",
+        "Jan"
+      ],
+      "focus_window": "Oct-Jan (Post-Monsoon / Festival & Winter Inversion)"
+    }
+  }
+}

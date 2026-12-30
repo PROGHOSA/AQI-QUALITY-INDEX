@@ -1,0 +1,5 @@
+city,days,start_date,end_date,aqi_mean,aqi_median,aqi_std,aqi_p95,aqi_max,pct_good_satisfactory,pct_poor_plus,pct_very_poor_plus,pct_severe,dominant_pollutant_mode
+Delhi,1826,2021-01-01,2025-12-31,229.15,225.55,128.48,408.45,434.0,21.08,52.79,43.76,11.34,PM10
+Kolkata,1826,2021-01-01,2025-12-31,168.06,143.8,100.69,314.38,337.5,34.39,40.42,18.13,0.0,PM2.5
+Mumbai,1826,2021-01-01,2025-12-31,102.98,106.95,43.65,173.0,219.9,45.67,0.82,0.0,0.0,PM10
+Bengaluru,1826,2021-01-01,2025-12-31,76.92,79.0,29.39,120.75,145.9,74.32,0.0,0.0,0.0,PM10

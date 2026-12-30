@@ -1,0 +1,38 @@
+[
+  {
+    "city": "Delhi",
+    "state": "Delhi",
+    "station_id": "DL001",
+    "station_name": "Anand Vihar, Delhi - DPCC",
+    "latitude": 28.6469,
+    "longitude": 77.316,
+    "climate_zone": "Indo-Gangetic Plain"
+  },
+  {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "station_id": "MH001",
+    "station_name": "Bandra Kurla Complex, Mumbai - MPCB",
+    "latitude": 19.0653,
+    "longitude": 72.8681,
+    "climate_zone": "Coastal West"
+  },
+  {
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "station_id": "WB001",
+    "station_name": "Ballygunge, Kolkata - WBPCB",
+    "latitude": 22.5368,
+    "longitude": 88.3638,
+    "climate_zone": "Lower Gangetic Delta"
+  },
+  {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "station_id": "KA001",
+    "station_name": "BTM Layout, Bengaluru - KSPCB",
+    "latitude": 12.9166,
+    "longitude": 77.6101,
+    "climate_zone": "Deccan Plateau"
+  }
+]

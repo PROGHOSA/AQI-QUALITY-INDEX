@@ -1,0 +1,17 @@
+city,season,mean_aqi,median_aqi,std_aqi,p90_aqi,pct_poor_plus,days
+Bengaluru,Monsoon,48.56,45.5,20.27,77.84,0.0,610
+Bengaluru,Post-Monsoon,93.52,95.8,23.49,121.36,0.0,305
+Bengaluru,Summer,82.33,82.4,21.42,111.22,0.0,460
+Bengaluru,Winter,98.52,101.2,18.24,120.6,0.0,451
+Delhi,Monsoon,94.12,92.1,47.15,153.02,2.62,610
+Delhi,Post-Monsoon,352.92,370.2,69.5,415.56,95.41,305
+Delhi,Summer,200.05,179.1,83.86,315.77,44.78,460
+Delhi,Winter,357.75,352.0,31.03,404.0,100.0,451
+Kolkata,Monsoon,65.52,62.2,31.44,108.63,0.0,610
+Kolkata,Post-Monsoon,245.86,263.0,66.89,315.3,74.75,305
+Kolkata,Summer,140.63,129.1,55.87,226.31,16.52,460
+Kolkata,Winter,282.12,301.0,37.6,315.3,96.23,451
+Mumbai,Monsoon,58.94,56.0,24.09,91.81,0.0,610
+Mumbai,Post-Monsoon,126.7,129.4,35.98,171.8,0.98,305
+Mumbai,Summer,105.9,109.2,27.54,137.51,0.0,460
+Mumbai,Winter,143.52,140.4,25.05,176.6,2.66,451

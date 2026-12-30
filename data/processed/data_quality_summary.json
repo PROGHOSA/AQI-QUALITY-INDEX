@@ -1,0 +1,112 @@
+{
+  "raw_rows": 7304,
+  "station_date_rows": 7304,
+  "duplicates_merged": 0,
+  "cleaned_daily_city_rows": 7304,
+  "cleaned_monthly_city_rows": 240,
+  "date_range": {
+    "start": "2021-01-01",
+    "end": "2025-12-31",
+    "calendar_days": 1826
+  },
+  "cities_count": 4,
+  "cities": [
+    "Bengaluru",
+    "Delhi",
+    "Kolkata",
+    "Mumbai"
+  ],
+  "stations_count": 4,
+  "stations_by_city": {
+    "Bengaluru": [
+      "BTM Layout, Bengaluru - KSPCB"
+    ],
+    "Delhi": [
+      "Anand Vihar, Delhi - DPCC"
+    ],
+    "Kolkata": [
+      "Ballygunge, Kolkata - WBPCB"
+    ],
+    "Mumbai": [
+      "Bandra Kurla Complex, Mumbai - MPCB"
+    ]
+  },
+  "outliers_cleaned": {
+    "PM2.5": 0,
+    "PM10": 0,
+    "NO2": 0,
+    "SO2": 0,
+    "CO": 0,
+    "O3": 0,
+    "NH3": 0,
+    "AQI": 0
+  },
+  "missingness_before": {
+    "PM2.5": {
+      "missing_count": 209,
+      "missing_pct": 2.86
+    },
+    "PM10": {
+      "missing_count": 229,
+      "missing_pct": 3.14
+    },
+    "NO2": {
+      "missing_count": 242,
+      "missing_pct": 3.31
+    },
+    "SO2": {
+      "missing_count": 207,
+      "missing_pct": 2.83
+    },
+    "CO": {
+      "missing_count": 229,
+      "missing_pct": 3.14
+    },
+    "O3": {
+      "missing_count": 232,
+      "missing_pct": 3.18
+    },
+    "NH3": {
+      "missing_count": 224,
+      "missing_pct": 3.07
+    },
+    "AQI": {
+      "missing_count": 7,
+      "missing_pct": 0.1
+    }
+  },
+  "missingness_after": {
+    "PM2.5": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "PM10": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "NO2": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "SO2": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "CO": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "O3": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "NH3": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    },
+    "AQI": {
+      "missing_count": 0,
+      "missing_pct": 0.0
+    }
+  }
+}

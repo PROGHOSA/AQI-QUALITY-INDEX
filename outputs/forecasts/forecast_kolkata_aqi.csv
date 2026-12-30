@@ -1,0 +1,13 @@
+date,city,target,model_name,yhat,yhat_lower,yhat_upper,predicted_bucket
+2026-01-01,Kolkata,AQI,Prophet,291.25,271.02,312.97,Poor
+2026-02-01,Kolkata,AQI,Prophet,262.24,240.89,283.52,Poor
+2026-03-01,Kolkata,AQI,Prophet,192.4,170.57,213.06,Moderate
+2026-04-01,Kolkata,AQI,Prophet,121.86,102.43,143.3,Moderate
+2026-05-01,Kolkata,AQI,Prophet,94.68,72.69,115.66,Satisfactory
+2026-06-01,Kolkata,AQI,Prophet,76.23,54.42,98.07,Satisfactory
+2026-07-01,Kolkata,AQI,Prophet,47.94,27.02,70.01,Good
+2026-08-01,Kolkata,AQI,Prophet,48.81,27.31,71.19,Good
+2026-09-01,Kolkata,AQI,Prophet,74.48,51.89,95.03,Satisfactory
+2026-10-01,Kolkata,AQI,Prophet,197.87,177.16,220.37,Moderate
+2026-11-01,Kolkata,AQI,Prophet,287.41,266.25,309.19,Poor
+2026-12-01,Kolkata,AQI,Prophet,279.24,257.04,300.49,Poor

@@ -1,0 +1,13 @@
+date,city,target,model_name,yhat,yhat_lower,yhat_upper,predicted_bucket
+2026-01-01,Mumbai,AQI,SARIMAX,139.71,0.0,500.0,Moderate
+2026-02-01,Mumbai,AQI,SARIMAX,136.11,0.0,500.0,Moderate
+2026-03-01,Mumbai,AQI,SARIMAX,104.38,0.0,500.0,Moderate
+2026-04-01,Mumbai,AQI,SARIMAX,99.22,0.0,500.0,Satisfactory
+2026-05-01,Mumbai,AQI,SARIMAX,105.45,0.0,500.0,Moderate
+2026-06-01,Mumbai,AQI,SARIMAX,66.96,0.0,500.0,Satisfactory
+2026-07-01,Mumbai,AQI,SARIMAX,50.78,0.0,500.0,Satisfactory
+2026-08-01,Mumbai,AQI,SARIMAX,41.99,0.0,500.0,Good
+2026-09-01,Mumbai,AQI,SARIMAX,68.53,0.0,500.0,Satisfactory
+2026-10-01,Mumbai,AQI,SARIMAX,98.82,0.0,500.0,Satisfactory
+2026-11-01,Mumbai,AQI,SARIMAX,142.8,0.0,500.0,Moderate
+2026-12-01,Mumbai,AQI,SARIMAX,146.3,0.0,500.0,Moderate

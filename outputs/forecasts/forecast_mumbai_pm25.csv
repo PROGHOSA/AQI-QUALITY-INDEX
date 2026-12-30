@@ -1,0 +1,13 @@
+date,city,target,model_name,yhat,yhat_lower,yhat_upper,predicted_bucket
+2026-01-01,Mumbai,PM2.5,SARIMAX,1000.0,,,
+2026-02-01,Mumbai,PM2.5,SARIMAX,0.0,,,
+2026-03-01,Mumbai,PM2.5,SARIMAX,1000.0,,,
+2026-04-01,Mumbai,PM2.5,SARIMAX,1000.0,,,
+2026-05-01,Mumbai,PM2.5,SARIMAX,0.0,,,
+2026-06-01,Mumbai,PM2.5,SARIMAX,1000.0,,,
+2026-07-01,Mumbai,PM2.5,SARIMAX,0.0,,,
+2026-08-01,Mumbai,PM2.5,SARIMAX,1000.0,,,
+2026-09-01,Mumbai,PM2.5,SARIMAX,1000.0,,,
+2026-10-01,Mumbai,PM2.5,SARIMAX,0.0,,,
+2026-11-01,Mumbai,PM2.5,SARIMAX,1000.0,,,
+2026-12-01,Mumbai,PM2.5,SARIMAX,0.0,,,

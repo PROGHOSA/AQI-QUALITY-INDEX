@@ -1,0 +1,13 @@
+date,city,target,model_name,yhat,yhat_lower,yhat_upper,predicted_bucket
+2026-01-01,Bengaluru,AQI,Prophet,97.14,87.01,107.2,Satisfactory
+2026-02-01,Bengaluru,AQI,Prophet,94.97,84.29,105.84,Satisfactory
+2026-03-01,Bengaluru,AQI,Prophet,91.83,81.36,102.6,Satisfactory
+2026-04-01,Bengaluru,AQI,Prophet,76.34,65.78,86.92,Satisfactory
+2026-05-01,Bengaluru,AQI,Prophet,74.25,63.77,84.36,Satisfactory
+2026-06-01,Bengaluru,AQI,Prophet,60.63,50.28,71.57,Satisfactory
+2026-07-01,Bengaluru,AQI,Prophet,38.49,27.77,49.42,Good
+2026-08-01,Bengaluru,AQI,Prophet,35.21,24.62,46.85,Good
+2026-09-01,Bengaluru,AQI,Prophet,53.58,42.84,63.93,Satisfactory
+2026-10-01,Bengaluru,AQI,Prophet,79.04,67.16,89.95,Satisfactory
+2026-11-01,Bengaluru,AQI,Prophet,104.43,93.78,115.33,Moderate
+2026-12-01,Bengaluru,AQI,Prophet,96.7,86.22,107.98,Satisfactory

@@ -1,0 +1,90 @@
+{
+  "Delhi": {
+    "AQI": {
+      "adf_statistic": -8.9406,
+      "p_value": 0.0,
+      "lags_used": 9,
+      "n_obs": 38,
+      "critical_value_5pct": -2.9413,
+      "is_stationary": true,
+      "recommended_d": 0,
+      "diff1_p_value": null
+    },
+    "PM2.5": {
+      "adf_statistic": -8.3633,
+      "p_value": 0.0,
+      "lags_used": 9,
+      "n_obs": 38,
+      "critical_value_5pct": -2.9413,
+      "is_stationary": true,
+      "recommended_d": 0,
+      "diff1_p_value": null
+    }
+  },
+  "Mumbai": {
+    "AQI": {
+      "adf_statistic": -2.5184,
+      "p_value": 0.11107,
+      "lags_used": 10,
+      "n_obs": 37,
+      "critical_value_5pct": -2.9435,
+      "is_stationary": false,
+      "recommended_d": 1,
+      "diff1_p_value": 0.0
+    },
+    "PM2.5": {
+      "adf_statistic": -2.3036,
+      "p_value": 0.17082,
+      "lags_used": 10,
+      "n_obs": 37,
+      "critical_value_5pct": -2.9435,
+      "is_stationary": false,
+      "recommended_d": 1,
+      "diff1_p_value": 0.0
+    }
+  },
+  "Kolkata": {
+    "AQI": {
+      "adf_statistic": -8.4873,
+      "p_value": 0.0,
+      "lags_used": 9,
+      "n_obs": 38,
+      "critical_value_5pct": -2.9413,
+      "is_stationary": true,
+      "recommended_d": 0,
+      "diff1_p_value": null
+    },
+    "PM2.5": {
+      "adf_statistic": -2.6336,
+      "p_value": 0.08625,
+      "lags_used": 10,
+      "n_obs": 37,
+      "critical_value_5pct": -2.9435,
+      "is_stationary": false,
+      "recommended_d": 1,
+      "diff1_p_value": 0.0
+    }
+  },
+  "Bengaluru": {
+    "AQI": {
+      "adf_statistic": -2.3375,
+      "p_value": 0.16016,
+      "lags_used": 10,
+      "n_obs": 37,
+      "critical_value_5pct": -2.9435,
+      "is_stationary": false,
+      "recommended_d": 1,
+      "diff1_p_value": 0.0
+    },
+    "PM2.5": {
+      "adf_statistic": -2.4617,
+      "p_value": 0.12507,
+      "lags_used": 10,
+      "n_obs": 37,
+      "critical_value_5pct": -2.9435,
+      "is_stationary": false,
+      "recommended_d": 1,
+      "diff1_p_value": 0.0
+    }
+  }
+}
